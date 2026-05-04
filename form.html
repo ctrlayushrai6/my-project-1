@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <style>
+        body{
+            background-color: rgb(244, 244, 209);
+        }
+        .container {
+            border: 2px solid red;
+            background-color: rgb(238, 238, 172);
+            height: 620px;
+            width: 1150px;
+            padding-left: 30px;
+            margin-left: 125px;
+            font-size: 20px;
+
+        }
+
+        .required::before {
+            content: " *";
+            color: red;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        h2 {
+            margin-top: 0px;
+            font-size: 35px;
+
+        }
+
+        .odd {
+            float: left;
+            margin-left: 100px;
+        }
+
+        .even {
+            float: right;
+            margin-right: 400px;
+        }
+        #item16{
+            float: right;
+            margin-right: 100px;
+        }
+        #item4{
+            float: right;
+            margin-right: 363px;
+        }
+        #item6{
+            float: right;
+            margin-right: 461px;
+        }
+        #item8{
+            float: right;
+            margin-right: 365px;
+        }
+        #item10{
+            float: right;
+            margin-right: 335px;
+        }
+        #item12{
+            float: right;
+            margin-right: 317px;
+        }
+        #item14{
+            float: right;
+            margin-right: 409px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Registration form</h1>
+    <div class="container">
+        <form action=""><br>
+            <h2>Personal information</h2>
+            <div id="item1" class="required odd">
+                <label>First name:</label>
+                <input type="text" required>            <!--first name-->
+            </div>
+
+            <div id="item2" class="required even ">
+                <label for="">Last name:</label>
+                <input type="text" required>             <!--last name-->
+            </div><br><br>
+
+            <div class="required odd" id="item3">
+                <label for="">Father's name:</label>
+                <input type="text" required>            <!--father name-->
+            </div>
+
+            <div class="required even" id="item4">
+                <label for="">Mother's name:</label>
+                <input type="text" required>            <!--mother name-->
+            </div><br><br>
+
+            <div class="required odd" id="item5">
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="male">Male
+                <input type="radio" name="gender" value="female">Female
+                <input type="radio" name="gender" value="other">Other <br><br>      <!--gender-->
+            </div>
+
+            <div class="required even" id="item6">
+                <label>DOB:</label>
+                <input type="date" required>            <!--dob-->
+            </div><br><br>
+
+            <div class="required odd" id="item7">
+                <label for="">Email:</label>
+                <input type="email" required>           <!--email-->
+            </div>
+
+            <div class="required even" id="item8">
+                <label for="">Phone number:</label>
+                <input type="number" required>          <!--phone number-->
+            </div><br><br>
+
+            <div class="required odd" id="item9">
+                <label for="">Present address</label>
+                <input type="textarea" required>        <!--present address-->
+            </div>
+
+            <div class="required even" id="item10">
+                <label for="">Permanent address</label>
+                <input type="textarea" required>        <!--permanent address-->
+            </div><br><br>
+
+            <h2>Academic information</h2>
+            <div class="required odd" id="item11">
+                <label for="">Branch:</label>
+                <select name="branch" id="branch">
+                    <option value="" disabled selected>select your course</option>
+                    <option value="cse">AI&ML</option>
+                    <option value="cse">DS</option>
+                    <option value="cse">IOT</option>
+                    <option value="elec">EE</option>            <!--branch-->
+                    <option value="elec">ECE</option>
+                    <option value="core">CE</option>
+                    <option value="core">ME</option>
+                </select>
+            </div>
+
+            <div class="required even" id="item12">
+                <label for="">Registration number:</label>
+                <input type="number" required>                      <!--registration number-->
+            </div><br><br>
+
+            <div class="required odd" id="item13">
+                <label for="">Roll number:</label>
+                <input type="text" required>                        <!--roll number-->
+            </div>
+
+            <div class="required even" id="item14">
+                <label for="">Semester:</label>
+                <select name="sem" id="sem">
+                    <option value="" disabled selected>select your semester</option>
+                    <option value="sem">1st</option>
+                    <option value="sem">2nd</option>
+                    <option value="sem">3rd</option>
+                    <option value="sem">4th</option>
+                    <option value="sem">5th</option>                <!--semester-->
+                    <option value="sem">6th</option>
+                    <option value="sem">7th</option>
+                    <option value="sem">8th</option>
+                </select>
+            </div><br><br><br>
+
+            <div class="required" id="item15">
+                <input type="checkbox" required>
+                I declare that the above information given is correct.
+            </div><br><br>
+
+            <div class="" id="item16">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+
+        </form>
+    </div>
+</body>
+
+</html>
